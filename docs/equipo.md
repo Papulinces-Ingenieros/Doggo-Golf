@@ -66,6 +66,7 @@
 ## Puntuación
 
 |GDD|Alcance realista|GDD más claro|Interés del equipo|TOTAL|
+|-|-|-|-|-|
 |Fluflu Magical Adventure|7|6|6|19|
 |Doggo Golf|9|6|9|25|
 |Delivery Frog|5|6|6|17|
