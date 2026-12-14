@@ -3,8 +3,8 @@
 | `MIEMBROS` | `PERFIL` |
 | :---: | :--- |
 | `Alejandro`| Jefe de proyecto // Artista/Técnico |  |
-| `Iván` | Programador // Probador |  |
-| `Jose` | Diseñador Juego // Diseñador Sonido |  |
+| `Iván` | Programador // Diseñador Sonido  |  |
+| `Jose` | Diseñador Juego // Probador|  |
 
 
 <details>
